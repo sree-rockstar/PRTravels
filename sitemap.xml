@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.prtravels.in/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.prtravels.in/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.prtravels.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.prtravels.in/"/>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/og-share.jpg</image:loc>
+      <image:title>PR Travels corporate EV transport Bangalore</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/tata-xpress-t.jpg</image:loc>
+      <image:title>Tata Xpress-T EV fleet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/byd-emax7.jpg</image:loc>
+      <image:title>BYD eMax 7 EV fleet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/tata-nexon.jpg</image:loc>
+      <image:title>Tata Nexon EV fleet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/mg-windsor.jpg</image:loc>
+      <image:title>MG Windsor EV fleet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.prtravels.in/kn/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.prtravels.in/"/>
+    <xhtml:link rel="alternate" hreflang="kn-IN" href="https://www.prtravels.in/kn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.prtravels.in/"/>
+  </url>
+  <url>
+    <loc>https://www.prtravels.in/services/corporate-employee-transport.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.prtravels.in/services/airport-transfer.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.prtravels.in/services/outstation-taxi.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.prtravels.in/services/local-ev-rental.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.prtravels.in/ttd-booking/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://www.prtravels.in/ttd-booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.prtravels.in/"/>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/ttd/ttd-pilgrimage-hero.jpg</image:loc>
+      <image:title>PR Travels Tirumala pilgrimage packages</image:title>
+      <image:caption>TTD booking assistance and Tirumala pilgrimage travel with PR Travels</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/byd-emax7.jpg</image:loc>
+      <image:title>BYD eMAX7 for Tirumala pilgrimage travel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/tata-nexon.jpg</image:loc>
+      <image:title>Tata Nexon for Tirumala pilgrimage travel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.prtravels.in/img/fleet/mg-windsor.jpg</image:loc>
+      <image:title>MG Windsor for Tirumala pilgrimage travel</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /kn/
+Allow: /services/
+Allow: /ttd-booking/
+
+Disallow: /old.html
+Disallow: /old/
+Disallow: /UN/
+Disallow: /backup/
+Disallow: /.env
+Disallow: /smtp-config.php
+Disallow: /mail.php
+
+Sitemap: https://www.prtravels.in/sitemap.xml

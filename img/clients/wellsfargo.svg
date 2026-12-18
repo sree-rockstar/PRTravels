@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 48" role="img" aria-label="Wells Fargo">
+  <title>Wells Fargo</title>
+  <rect x="0" y="6" width="36" height="36" rx="2" fill="#D71E28"/>
+  <path d="M8 30V18h5.2c3.4 0 5.5 1.7 5.5 4.3 0 2.7-2.1 4.4-5.5 4.4H11.2V30H8zm3.2-5.4h1.8c1.5 0 2.4-.8 2.4-2s-.9-1.9-2.4-1.9h-1.8v3.9zM21.5 30l3.4-12h3.5l3.4 12h-3.3l-.55-2.1h-3.2L24.7 30h-3.2zm4.05-4.7h2.1l-1.05-3.9-1.05 3.9z" fill="#fff"/>
+  <text x="48" y="32" fill="#F5F2EA" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Wells Fargo</text>
+</svg>
